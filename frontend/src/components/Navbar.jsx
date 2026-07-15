@@ -6,11 +6,9 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           {/* Sora Logo */}
-          <img 
-            src="/logo.png" 
-            alt="Sora Logo" 
-            className="w-10 h-10 object-contain"
-          />
+          <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center shadow-lg">
+            <span className="text-white font-bold text-lg">S</span>
+          </div>
           <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
             Sora 3
           </h1>
